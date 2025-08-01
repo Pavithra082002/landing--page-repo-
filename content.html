@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css" integrity="sha512-J2Gce+WmOttffHOrVKLTlzxIalPXUMDbSfn5ADqp8Vj9EngnjNHr+jjiL3ZB8muEzo+K51gU10X+0eGqGNL7QA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+    <div class="container">
+         <div class="left-panel">
+            <div class="content">
+                </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="form-wrapper">
+              <div class="form-container">
+                <h2>Get in Touch!</h2>
+                <form>
+                    <input type="text" name="name" placeholder="Name *" required>
+                    <input type="tel" name="contact" placeholder="Contact No *" required>
+                    <input type="email" name="email" placeholder="Email *" required>
+                    <select name="configuration" required>
+                        <option value="" disabled selected>Select Configuration</option>
+                        <option value="4bhk">4 BHK -3044 SQFT-$4.28 Cr onwards</option>
+                    </select>
+                    <div class="agreement">
+                        <input type="checkbox" id="agree" name="agree" checked>
+                        <label for="agree">I agree to receive more information</label>
+                    </div>
+                    <button type="submit">SUBMIT</button>
+                </form>
+              </div>
+            </div>
+        </div>
+    </div>
+</header>
+   
+     <button id="openModalBtn" class="request-brochure">Request Brochure</button>
+    <div id="callbackModal" class="modal-overlay ">
+        <div class="modal-content">
+            <span class="close-btn">×</span>
+            <div class="form-inner-wrapper"></div>
+            <h2>Schedule a Callback</h2>
+            
+            <form>
+                <input type="text" placeholder="Name *" required>
+                <input type="tel" placeholder="Contact No *" required>
+                <input type="email" placeholder="Email *" required>
+                <select required>
+                    <option value="" disabled selected>Select Configuration</option>
+                    <option value="4bhk">4 BHK -3044 SQFT-$4.28 Cr onwards</option>
+                </select>
+
+                <div class="recaptcha-placeholder">
+                    <div class="recaptcha-checkbox"></div>
+                    <input type="checkbox" id="robotCheck">
+                    <label for="robotCheck">I'm not a robot</label>
+                    <img src="assets/arrows-spin-solid-full.svg" alt="reCAPTCHA logo">
+                </div>
+                
+                <div class="agreement-row">
+                    <input type="radio" id="agree" name="agreement" checked>
+                    <label for="agree">I agree to receive more information</label>
+                </div>
+
+                <button type="submit" class="submit-btn">SUBMIT</button>
+            </form>
+        </div>
+    </div>
+
+    
+
+
+    <section class="about-section">
+    <div class="about-container">
+        <div class="content-wrapper ">
+        <h2 class="hidden">
+            ABOUT 66 & SHIBUI
+        </h2>
+        <p class="about-description">
+            Introducing the Black Series, dedicated to redefining luxury at every home touchpoint. From its distinctive black clay tile exterior to the sophisticated lobbies, this series sets a new benchmark for architectural excellence. Assetz 66 & SHIBUI offers a collection of 96 exclusive apartments with diverse amenities, where luxury meets distinction. Located on Whitefield Main Road, East Bangalore, these premium 3 & 4 BHK signature residences offer a harmonious blend of sophistication and nature.
+        </p>
+
+        <div class="features-grid">
+            <div class="feature-item">
+                <img src="assets/white-tree icon.webp" alt="Balcony Icon"/> Big Balcony Homes
+            </div>
+            <div class="feature-item">
+                <img src="assets/white-tree icon.webp" alt="Green Cover Icon"/> 75% Open Space & 26% Green Cover
+            </div>
+            <div class="feature-item">
+                <img src="assets/white-tree icon.webp" alt="Clubhouse Icon"/> International Standard Clubhouse
+            </div>
+            <div class="feature-item">
+                <img src="assets/white-tree icon.webp" alt="Experience Icon"/> Immersive Biophilic Experience
+            </div>
+        </div>
+     </div>
+    </div>
+ </section>
+
+
+
+
+
+<section class="living-section">
+    <div class="living-container">
+        <div class="living-header hidden">
+            <h3>EXCEPTIONAL LIVING UNVEILED</h3>
+            <p>Explore the Essence Beyond Features.</p>
+        </div>
+
+        <div class="living-columns">
+            <div class="column-left">
+                <img src="assets/Gallery3.webp" alt="Assetz 66 & Shibui Building Exterior" height="350px" width="10px">
+            </div>
+            <div class="column-right">
+                <ul>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon">Filled with convenience, culture, and vibrant communities</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> Big balcony homes</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> Handpicked high-end specifications</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> 24/7 security personnel</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> CCTV surveillance</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> Curated with a myriad of world-class amenities</li>
+                    <li><img src="assets/white-tree icon.webp" alt="Icon"> An exclusive Black Series project</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <section class="config-section">
+        <div class="config-container">
+            <div class="config-header hidden">
+                <h2>CONFIGURED PERFECTION</h2>
+                <p>Where Every Detail Aligns for Your Ideal Living Space.</p>
+            </div>
+
+            <div class="plans-wrapper">
+                <div class="plan-box">
+                    <h3>UNIT PLANS</h3>
+                    <div class="indicator-bar"></div>
+                    
+                    <ul class="plan-details">
+                        <li>
+                            <img class= "plan-icon" src="assets/bed-icon.webp" alt="Bed Icon">
+                            <div>
+                                <span>Signature</span>
+                                <strong>4 BHKs</strong>
+                            </div>
+                        </li>
+                        <li>
+                            <img class="plan-icon" src="assets/sq-icon.webp" alt="Area Icon">
+                            <div>
+                                <strong>3044</strong>
+                                <span>SQFT</span>
+                            </div>
+                        </li>
+                        <li>
+                            <img class="plan-icon" src="assets/ft-icon.webp" alt="Efficiency Icon">
+                            <div>
+                                <span>High Total Carpet</span>
+                                <span>Area Efficiency - <strong>75%</strong></span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="plan-box">
+                    <h3>4 BHK</h3>
+                    <div class="indicator-bar"></div>
+
+                    <div class="area-detail">
+                        <strong>3044 SQFT</strong>
+                        <span>SBUA</span>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="area-detail">
+                        <strong>2280 SQFT</strong>
+                        <span>TOTAL CARPET AREA (RERA + BALCONY)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="location-section">
+        <div class="location-header hidden">
+            <h2>BRIMMING WITH CONVENIENCE, CULTURE & COMMUNITIES</h2>
+            <p>A vibrant high street, with everything you need just a heartbeat away.</p>
+        </div>
+
+        <div class="location-content">
+            <div class="map-column">
+                <img src="assets/Map.webp" alt="Location Map of Assetz 66 & Shibui" class="location-map">
+                <p class="map-disclaimer">ETA as per Google Maps. May vary depending on time of day and mode of transport.</p>
+            </div>
+            <div class="accordion-column hidden">
+                <div class="accordion">
+                    <div class="accordion-item active">
+                        <div class="accordion-header">
+                            <h4>School</h4>
+                            <span class="plus-minus">-</span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><span>National Public School</span> <span>14 mins</span></li>
+                                <li><span>VIBGYOR High School</span> <span>15 mins</span></li>
+                                <li><span>Chrysalis High School</span> <span>17 mins</span></li>
+                                <li><span>Global Indian International</span> <span>20 mins</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Hospital</h4>
+                            <span class="plus-minus">+</span>
+                        </div>
+                        <div class="accordion-content">
+                             <ul>
+                                <li><span>Svastra Hospital</span> <span>2 mins</span></li>
+                                <li><span>Motherhood Hospital</span> <span>4 mins</span></li>
+                                <li><span>Manipal Hospital</span> <span>5 mins</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Tech Parks</h4>
+                            <span class="plus-minus">+</span>
+                        </div>
+                        <div class="accordion-content">
+                             <ul>
+                                <li><span>Sigma Tech Park</span> <span>6 mins</span></li>
+                                <li><span>GR Tech Park</span> <span>7 mins</span></li>
+                                <li><span>ITPB</span> <span>9 mins</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Shopping Malls</h4>
+                            <span class="plus-minus">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul>
+                                <li><span>Nexus Whitefield</span> <span>3 mins</span></li>
+                                <li><span>Virginia Mall</span> <span>6 mins</span></li>
+                                <li><span>Phoenix Marketcity</span> <span>20 mins</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Connectivity</h4>
+                            <span class="plus-minus">+</span>
+                        </div>
+                        <div class="accordion-content">
+                           <ul>
+                                <li><span>Hope Farm Junction</span> <span>5 mins</span></li>
+                                <li><span>Kadugodi Metro Station</span> <span>6 mins</span></li>
+                                <li><span>ITPL Metro Station</span> <span>8 mins</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <button class="download-btn">Download Brochure</button>
+            </div>
+        </div>
+    </section>
+
+
+
+ <section class="amenities-section">
+        <div class="amenities-header hidden">
+            <h2>ELEVATE EVERY SECOND, EVERY MOVE</h2>
+            <p>With exclusive access to the best of world-class amenities.</p>
+        </div>
+
+        <div class="amenities-content">
+            <div class="amenities-list-image">
+                <img src="assets/Imagec8.webp" alt="A list of Common and Clubhouse Amenities">
+            </div>
+            <div class="amenities-gallery">
+                <img src="assets/simage.jpg" alt="A grid of six amenity images including a pool, yoga, gym, tennis court, lawn, and billiards table.">
+            </div>
+        </div>
+    </section>
+
+    
+    
+
+    <section class="plans-section ">
+            <h2 class="hidden">MASTER PLAN & FLOOR PLAN</h2>
+            
+            <div class="plans-grid">
+                <div class="plan-item-wrapper">
+                    <div class="plan-card">
+                        <img src="assets/MP-02 (1) (1).webp" alt="Master Plan Layout">
+                    </div>
+                    <p>Master Plan</p>
+                </div>
+
+                <div class="plan-item-wrapper">
+                    <div class="plan-card">
+                        <img src="assets/Floor plan-01.webp" alt="3 BHK Apartment Floor Plan">
+                    </div>
+                    <p>3 BHK Apartments</p>
+                </div>
+
+                <div class="plan-item-wrapper">
+                    <div class="plan-card">
+                        <img src="assets/Floor plan-02.webp" alt="4 BHK Apartment Floor Plan">
+                    </div>
+                    <p>4 BHK Apartments</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="gallery-section">
+        <h2 class="hidden">PROJECT GALLERY</h2>
+        <div class="gallery-grid">
+            <div class="gallery-image">
+                <img src="assets/Gallery1.webp" alt="Project Gallery Image: Balcony with seating">
+            </div>
+            <div class="gallery-image">
+                <img src="assets/Gallery2.webp" alt="Project Gallery Image: Building exterior entrance">
+            </div>
+            <div class="gallery-image">
+                <img src="assets/Gallery11.webp" alt="Project Gallery Image: Swimming pool at dusk">
+            </div>
+            <div class="gallery-image">
+                <img src="assets/Gallery4.webp" alt="Project Gallery Image: Building facade">
+            </div>
+            <div class="gallery-image">
+                <img src="assets/Gallery5.webp" alt="Project Gallery Image: Dining room interior">
+            </div>
+            <div class="gallery-image">
+                <img src="assets/Gallery8.webp" alt="Project Gallery Image: Building exterior at night">
+            </div>
+        </div>
+    </section>
+
+
+
+
+   
+    <section class="site-visit-section">
+        <div class="site-visit-container">
+            <h2 class="hidden">REQUEST FOR A SITE VISIT</h2>
+
+            <form>
+                <div class="form-row">
+                    <div class="input-group">
+                        <span class="icon-wrapper"><img src="assets/user-solid-full.svg" alt="Name Icon"></span>
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <span class="icon-wrapper"><img src="assets/Screenshot (241).png" alt="Contact Icon"></span>
+                        <input type="tel" placeholder="Contact No *" required>
+                    </div>
+                   
+                    <div class="input-group">
+                        <span class="icon-wrapper"><img src="assets/envelope-regular-full.svg" alt="Email Icon"></span>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                   
+                    <div class="input-group">
+                        <span class="icon-wrapper"><img src="assets/icon.png" alt="Configuration Icon"></span>
+                        <select required>
+                            <option value="" disabled selected>Select Configuration</option>
+                            <option value="3bhk">3 BHK</option>
+                            <option value="4bhk">4 BHK</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="agreement-row">
+                    <input type="radio" id="agree" name="agreement" checked>
+                    <label for="agree">I agree to receive more information</label>
+                </div>
+
+                <div class="submit-row">
+                    <button type="submit">SUBMIT</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+    <footer class="final-footer">
+        <div class="footer-container">
+            <h2>ABOUT ASSETZ PROPERTY GROUP</h2>
+            <p>
+                Assetz Property Group was formed in 2006. In over a decade, Assetz has set the pace for a future that is better designed and smarter. With trendsetting leaps in smart design to partnerships with trusted entities, Assetz is one step ahead of a future that is envisioned keeping their customers in mind.
+            </p>
+            <p>
+                Innovation and design have always been at the core of Assetz offerings, each of which carries the stamp of innovation and well-thought-out quality. This principle is reflected in every facet of construction – from the master plan, development strategy, architecture, location, property management, down to every hinge, tile and square inch. With 30+ completed projects and 27+ that are live, Assetz Property Group has a presence all across Bangalore.
+            </p>
+            <h3>RERA NO. PRM/KA/RERA/1251/446/PR/300124/006601</h3>
+            <p class="disclaimer">
+                <strong>DISCLAIMER:</strong> The content is for information purposes only and does not constitute an offer to avail of any service. Prices mentioned are subject to change without notice and properties mentioned are subject to availability. Images are for representation purposes only. This is the official website of Assetz Property. We may share data with rera registered brokers/companies for further processing. We may also send updates to the mobile number/email id registered with us. All Rights Reserved.
+            </p>
+            <a href="#" class="privacy-link">Privacy Policy</a>
+            <img src="assets/NOC-Sticker.webp" alt="Project is Financed by and Mortgaged to Aditya Birla Housing Finance Ltd." class="financer-logo">
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
